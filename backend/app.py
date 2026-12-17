@@ -1602,6 +1602,8 @@ def generate_pdf_report():
     except Exception as e:
         logger.error(f"Report generation error: {e}")
         import traceback
+import utils.transport
+import utils.session
         logger.error(traceback.format_exc())
         return jsonify({'error': str(e)}), 500
 
